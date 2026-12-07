@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.4](https://github.com/Jmainguy/bible/compare/v1.0.3...v1.0.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update Go dependencies ([876afd0](https://github.com/Jmainguy/bible/commit/876afd084812d6290b730e43abb9f532d98c0ac4))
+* **deps:** update module modernc.org/sqlite to v1.58.0 ([#59](https://github.com/Jmainguy/bible/issues/59)) ([55c98a5](https://github.com/Jmainguy/bible/commit/55c98a5ebd5bc4c21478c41762241e42c06d58a1))
+* **deps:** update module modernc.org/sqlite to v1.60.1 ([#61](https://github.com/Jmainguy/bible/issues/61)) ([475814e](https://github.com/Jmainguy/bible/commit/475814ea4ce451604a0c468fb4552ceb2aaa5936))
+* **deps:** update module modernc.org/sqlite to v1.63.0 ([#62](https://github.com/Jmainguy/bible/issues/62)) ([411c927](https://github.com/Jmainguy/bible/commit/411c927d0c01b61e04e878154ba612309ba22874))
+
 ## [1.0.3](https://github.com/Jmainguy/bible/compare/v1.0.2...v1.0.3) (2026-08-24)
 
 
